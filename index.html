@@ -97,25 +97,45 @@
             <span class="service-number">01</span>
             <div class="service-icon icon-code" aria-hidden="true"><span>&lt;/&gt;</span></div>
             <div class="service-copy"><h3>Desarrollo digital</h3><p>Software y aplicaciones web a la medida de los procesos y objetivos de tu empresa.</p></div>
-            <span class="service-arrow" aria-hidden="true">↗</span>
+            <button class="service-arrow service-toggle" type="button" aria-expanded="false" aria-controls="service-details-1" aria-label="Ver detalles de desarrollo digital">↘</button>
+            <div class="service-details" id="service-details-1" hidden>
+              <p>Un punto de partida claro para digitalizar y hacer crecer tu operación.</p>
+              <div class="service-tags"><span>Sitios web</span><span>Aplicaciones</span><span>Automatización</span></div>
+              <a class="service-contact" href="#contacto" data-service="Desarrollo digital">Hablemos de tu proyecto <span aria-hidden="true">↗</span></a>
+            </div>
           </article>
           <article class="service-item reveal">
             <span class="service-number">02</span>
             <div class="service-icon icon-design" aria-hidden="true"><span>◩</span></div>
             <div class="service-copy"><h3>Diseño web y gráfico</h3><p>Identidades y sitios web claros, memorables y diseñados para cada pantalla.</p></div>
-            <span class="service-arrow" aria-hidden="true">↗</span>
+            <button class="service-arrow service-toggle" type="button" aria-expanded="false" aria-controls="service-details-2" aria-label="Ver detalles de diseño web y gráfico">↘</button>
+            <div class="service-details" id="service-details-2" hidden>
+              <p>Una presencia visual coherente, desde la primera impresión hasta cada interacción.</p>
+              <div class="service-tags"><span>Identidad visual</span><span>Experiencia web</span><span>Diseño gráfico</span></div>
+              <a class="service-contact" href="#contacto" data-service="Diseño web y gráfico">Hablemos de tu proyecto <span aria-hidden="true">↗</span></a>
+            </div>
           </article>
           <article class="service-item reveal">
             <span class="service-number">03</span>
             <div class="service-icon icon-photo" aria-hidden="true"><span>◉</span></div>
             <div class="service-copy"><h3>Fotografía</h3><p>Imágenes originales que cuentan lo que hace especial a tu marca y a tu equipo.</p></div>
-            <span class="service-arrow" aria-hidden="true">↗</span>
+            <button class="service-arrow service-toggle" type="button" aria-expanded="false" aria-controls="service-details-3" aria-label="Ver detalles de fotografía">↘</button>
+            <div class="service-details" id="service-details-3" hidden>
+              <p>Imágenes con intención para presentar tu producto, equipo o espacio.</p>
+              <div class="service-tags"><span>Producto</span><span>Retrato</span><span>Espacios</span></div>
+              <a class="service-contact" href="#contacto" data-service="Fotografía">Hablemos de tu proyecto <span aria-hidden="true">↗</span></a>
+            </div>
           </article>
           <article class="service-item reveal">
             <span class="service-number">04</span>
             <div class="service-icon icon-social" aria-hidden="true"><span>✳</span></div>
             <div class="service-copy"><h3>Campañas sociales</h3><p>Contenido y campañas para conectar con las personas en redes sociales.</p></div>
-            <span class="service-arrow" aria-hidden="true">↗</span>
+            <button class="service-arrow service-toggle" type="button" aria-expanded="false" aria-controls="service-details-4" aria-label="Ver detalles de campañas sociales">↘</button>
+            <div class="service-details" id="service-details-4" hidden>
+              <p>Ideas creativas que le dan coherencia y dirección a la conversación digital.</p>
+              <div class="service-tags"><span>Contenido</span><span>Concepto creativo</span><span>Campañas</span></div>
+              <a class="service-contact" href="#contacto" data-service="Campañas sociales">Hablemos de tu proyecto <span aria-hidden="true">↗</span></a>
+            </div>
           </article>
         </div>
       </div>
@@ -191,11 +211,27 @@
             <input id="email" name="email" type="email" autocomplete="email" placeholder="nombre@empresa.com" required>
           </div>
           <div class="form-row">
+            <label for="service">Servicio de interés</label>
+            <select id="service" name="service">
+              <option value="">Todavía no lo tengo claro</option>
+              <option>Desarrollo digital</option>
+              <option>Diseño web y gráfico</option>
+              <option>Fotografía</option>
+              <option>Campañas sociales</option>
+              <option>Un poco de todo</option>
+            </select>
+          </div>
+          <div class="form-row">
             <label for="project">¿En qué podemos ayudarte?</label>
             <textarea id="project" name="project" rows="3" placeholder="Cuéntanos brevemente sobre tu proyecto..." required></textarea>
           </div>
           <button class="button button-accent form-submit" type="submit">Preparar mensaje <span aria-hidden="true">↗</span></button>
-          <p class="form-note" id="form-note" aria-live="polite">Este formulario es una muestra y todavía no envía información.</p>
+          <p class="form-note" id="form-note" aria-live="polite">Prepara un mensaje para copiar y compartir por tu canal preferido.</p>
+          <div class="draft-panel" id="draft-panel" hidden>
+            <label for="message-draft">Tu mensaje listo para compartir</label>
+            <textarea id="message-draft" rows="6" readonly></textarea>
+            <button class="button button-outline" id="copy-draft" type="button">Copiar mensaje <span aria-hidden="true">⧉</span></button>
+          </div>
         </form>
       </div>
       <div class="contact-bottom shell">
